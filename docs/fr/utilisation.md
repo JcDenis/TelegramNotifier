@@ -1,6 +1,6 @@
 # TelegramNotifier : guide d'utilisation
 
-TelegramNotifier envoie un message Telegram à chaque nouveau commentaire publié sur votre blog. Chaque utilisateur choisit lui-même ce qu'il veut recevoir, depuis ses préférences.
+TelegramNotifier envoie un message Telegram à chaque nouveau commentaire laissé sur votre blog, y compris ceux qui attendent votre validation. Seuls les commentaires classés comme indésirables n'en déclenchent pas. Chaque utilisateur choisit lui-même ce qu'il veut recevoir, depuis ses préférences.
 
 Le plugin n'a pas de page d'administration.
 
