@@ -48,7 +48,7 @@ class TelegramUser
     public function __construct(
         public readonly string $user = '',
         public readonly int $chat = 0,
-        public readonly string $token = ''
+        #[\SensitiveParameter] public readonly string $token = ''
     ) {
         if ($this->user === '') {
             return;
